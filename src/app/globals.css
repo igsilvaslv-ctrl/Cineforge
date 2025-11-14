@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  /* Cores principais */
+  --color-primary: #8B5CF6;
+  --color-secondary: #00B4D8;
+  --color-background: #121212;
+  
+  /* Animações customizadas */
+  --animate-pulse: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  
+  /* Delays de animação */
+  --animation-delay-2000: 2s;
+  --animation-delay-4000: 4s;
+}
+
+@layer utilities {
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+  
+  .animation-delay-4000 {
+    animation-delay: 4s;
+  }
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Animação de gradiente */
+@keyframes gradient-shift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient-shift 3s ease infinite;
+}
